@@ -1,1 +1,1 @@
-* [Updating Bower](https://github.com/tablelist/api/wiki/Bookings)
+* [Updating Bower](https://github.com/tablelist/tablelist.js/wiki/Updating-Bower)
