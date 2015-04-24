@@ -25,6 +25,7 @@ This will run our default gulp task which will create a release build of the SDK
 
 ```git push --tags```
 
+You should see a message saing a new tag was created. To verify your tag was created (click here)[https://github.com/tablelist/tablelist.js/releases].
 ***
 
 Now bower will be able to find the new version of our SDK with all of your changes. To use the latest version of the SDK in another project (web, or partners, etc...) just bump the package version number in ```bower.json``` and run ```bower update```
