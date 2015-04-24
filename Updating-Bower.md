@@ -15,11 +15,15 @@ This will run our default gulp task which will create a release build of the SDK
 
 5) Create a tag of your commit
 
-```git tag --a version# -m bump```
+```git tag -a version# -m bump```
 
 6) Push your changes
 
 ```git push```
+
+7) Push your tags
+
+```git push --tags```
 
 ***
 
