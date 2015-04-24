@@ -24,3 +24,6 @@ This will run our default gulp task which will create a release build of the SDK
 ***
 
 Now bower will be able to find the new version of our SDK with all of your changes. To use the latest version of the SDK in another project (web, or partners, etc...) just bump the package version number in ```bower.json``` and run ```bower update```
+
+
+##Trouble Shooting
